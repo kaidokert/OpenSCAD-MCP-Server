@@ -34,7 +34,7 @@ zeroconf>=0.39.0
 aiohttp>=3.8.4
 
 # 3D Reconstruction - CUDA Multi-View Stereo
-open3d>=0.17.0
+# open3d>=0.17.0
 trimesh>=3.21.0
 pyrender>=0.1.45
 
